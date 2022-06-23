@@ -9,7 +9,9 @@
 ## 2. Questions
 * Logged in users can post questions to the main questions homepage
 * Logged in users can edit and delete their own questions
+* Logged in users can view all of their questions in their personal profile page
 
 ## 3. Answers
 * Logged in users can leave answers on other another user's questions 
 * Logged in users can edit and delete their own answers
+* Logged in users can view all of their answers in their profile page
