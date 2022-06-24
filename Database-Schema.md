@@ -1,3 +1,4 @@
+v1.2
 
-![Woofoura schema](https://user-images.githubusercontent.com/96565654/175391096-812a2fae-3cb5-4489-8af7-38835efbbf21.png)
+![Woofoura schema](https://user-images.githubusercontent.com/96565654/175667549-a6fd25d3-8106-4cf2-a23e-c3af49d7395b.png)
 
